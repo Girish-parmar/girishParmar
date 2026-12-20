@@ -1,8 +1,8 @@
 import { x as require_jsx_runtime, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { _ as whatsapp, d as importantCertificates, r as certificates, s as epatCertificates } from "./router-B9_cz6wp.mjs";
-import { n as SiteFrame, t as PageIntro } from "./shell-zwIOBxAs.mjs";
+import { _ as whatsapp, d as importantCertificates, r as certificates, s as epatCertificates } from "./router-rWamx3MD.mjs";
+import { n as SiteFrame, t as PageIntro } from "./shell-BSbbXYAf.mjs";
 import { n as ExternalLink, r as Section } from "./ui-BNq44OHh.mjs";
-// node_modules/.nitro/vite/services/ssr/assets/achievements-iV28_lOe.js
+// node_modules/.nitro/vite/services/ssr/assets/achievements-BgyJKnaL.js
 var import_jsx_runtime = require_jsx_runtime();
 function AchievementsPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SiteFrame, { children: [

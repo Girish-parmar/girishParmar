@@ -1,8 +1,8 @@
 import { x as require_jsx_runtime, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { _ as whatsapp, d as importantCertificates, p as practice } from "./router-B9_cz6wp.mjs";
-import { n as SiteFrame, t as PageIntro } from "./shell-zwIOBxAs.mjs";
+import { _ as whatsapp, d as importantCertificates, p as practice } from "./router-rWamx3MD.mjs";
+import { n as SiteFrame, t as PageIntro } from "./shell-BSbbXYAf.mjs";
 import { n as ExternalLink, r as Section, t as Card } from "./ui-BNq44OHh.mjs";
-// node_modules/.nitro/vite/services/ssr/assets/expertise-DzgO-uzn.js
+// node_modules/.nitro/vite/services/ssr/assets/expertise-ByAOuOfV.js
 var import_jsx_runtime = require_jsx_runtime();
 function ExpertisePage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SiteFrame, { children: [

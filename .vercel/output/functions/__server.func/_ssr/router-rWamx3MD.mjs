@@ -2,7 +2,7 @@ import { r as __toESM } from "../_runtime.mjs";
 import { Kt as notFound, _ as createFileRoute, b as useRouter, d as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, qt as require_react, u as Scripts, v as createRootRoute, x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { n as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-// node_modules/.nitro/vite/services/ssr/assets/router-B9_cz6wp.js
+// node_modules/.nitro/vite/services/ssr/assets/router-rWamx3MD.js
 var import_jsx_runtime = require_jsx_runtime();
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var __defProp = Object.defineProperty;
@@ -609,7 +609,7 @@ var promos = [
 		href: "https://olma.in"
 	}
 ];
-var styles_default = "/assets/styles-DReXu_ly.css";
+var styles_default = "/assets/styles-CVga1MjT.css";
 var personSchema = {
 	"@context": "https://schema.org",
 	"@graph": [{
@@ -691,7 +691,7 @@ var Route$7 = createRootRoute({
 		] })]
 	})
 });
-var $$splitComponentImporter$6 = () => import("./routes-LvOcLlvg.mjs");
+var $$splitComponentImporter$6 = () => import("./routes-Bpa_jPQT.mjs");
 var Route$6 = createFileRoute("/")({
 	head: () => ({ meta: [{ title: site.name }, {
 		name: "description",
@@ -699,7 +699,7 @@ var Route$6 = createFileRoute("/")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$6, "component")
 });
-var $$splitComponentImporter$5 = () => import("./about-CqZtUYvY.mjs");
+var $$splitComponentImporter$5 = () => import("./about-BXVKjUYM.mjs");
 var Route$5 = createFileRoute("/about")({
 	head: () => ({ meta: [{ title: `About | ${site.name}` }, {
 		name: "description",
@@ -707,7 +707,7 @@ var Route$5 = createFileRoute("/about")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$5, "component")
 });
-var $$splitComponentImporter$4 = () => import("./achievements-iV28_lOe.mjs");
+var $$splitComponentImporter$4 = () => import("./achievements-BgyJKnaL.mjs");
 var Route$4 = createFileRoute("/achievements")({
 	head: () => ({ meta: [{ title: `Achievements | ${site.name}` }, {
 		name: "description",
@@ -715,7 +715,7 @@ var Route$4 = createFileRoute("/achievements")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$4, "component")
 });
-var $$splitComponentImporter$3 = () => import("./contact-B8GsDrLw.mjs");
+var $$splitComponentImporter$3 = () => import("./contact-B4R6RZKU.mjs");
 var Route$3 = createFileRoute("/contact")({
 	head: () => ({ meta: [{ title: `Contact | ${site.name}` }, {
 		name: "description",
@@ -723,7 +723,7 @@ var Route$3 = createFileRoute("/contact")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./courses-zRxLPSeA.mjs");
+var $$splitComponentImporter$2 = () => import("./courses-caYLxwbm.mjs");
 var Route$2 = createFileRoute("/courses")({
 	head: () => ({ meta: [{ title: `Programs | ${site.name}` }, {
 		name: "description",
@@ -731,7 +731,7 @@ var Route$2 = createFileRoute("/courses")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter$1 = () => import("./expertise-DzgO-uzn.mjs");
+var $$splitComponentImporter$1 = () => import("./expertise-ByAOuOfV.mjs");
 var Route$1 = createFileRoute("/expertise")({
 	head: () => ({ meta: [{ title: `Practice | ${site.name}` }, {
 		name: "description",
@@ -739,7 +739,7 @@ var Route$1 = createFileRoute("/expertise")({
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./certificate._id-Ct1lyQbB.mjs");
+var $$splitComponentImporter = () => import("./certificate._id-DiDib4d9.mjs");
 var Route = createFileRoute("/certificate/$id")({
 	head: ({ params }) => {
 		const found = getCertificate(params.id);

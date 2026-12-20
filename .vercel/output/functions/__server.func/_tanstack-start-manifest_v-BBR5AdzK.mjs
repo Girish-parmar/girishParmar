@@ -1,4 +1,4 @@
-// node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-n5FDmYav.js
+// node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-BBR5AdzK.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/workspace/src/routes/__root.tsx",
@@ -11,71 +11,71 @@ var tsrStartManifest = () => ({ routes: {
 			"/expertise",
 			"/certificate/$id"
 		],
-		preloads: ["/assets/index-BnnDmtUr.js"],
+		preloads: ["/assets/index-BMrdew-7.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-BnnDmtUr.js"
+			src: "/assets/index-BMrdew-7.js"
 		} }]
 	},
 	"/": {
 		filePath: "/workspace/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-HpVJTZpq.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/routes-bUlD2Rk0.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/about": {
 		filePath: "/workspace/src/routes/about.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/about-CalYhiS_.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/about-DdHB9wnZ.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/achievements": {
 		filePath: "/workspace/src/routes/achievements.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/achievements-BhcnUgiM.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/achievements-gjpUozMZ.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/contact": {
 		filePath: "/workspace/src/routes/contact.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/contact-U0LOzxl4.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/contact-D7o1JWu3.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/courses": {
 		filePath: "/workspace/src/routes/courses.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/courses-X_OJx89W.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/courses-3390I68B.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/expertise": {
 		filePath: "/workspace/src/routes/expertise.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/expertise-p_iCX66l.js",
-			"/assets/shell-e-RbBsWs.js",
-			"/assets/ui-BekK5U67.js"
+			"/assets/expertise-CkQazY2S.js",
+			"/assets/shell-BrJztEaQ.js",
+			"/assets/ui-CQP7iU4O.js"
 		]
 	},
 	"/certificate/$id": {
 		filePath: "/workspace/src/routes/certificate.$id.tsx",
 		children: void 0,
-		preloads: ["/assets/certificate._id-NHLhJEjg.js", "/assets/shell-e-RbBsWs.js"]
+		preloads: ["/assets/certificate._id-DpSh_Kmd.js", "/assets/shell-BrJztEaQ.js"]
 	}
 } });
 export { tsrStartManifest };

@@ -1,7 +1,7 @@
 import { x as require_jsx_runtime, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { l as getCertificate, n as Route } from "./router-B9_cz6wp.mjs";
-import { n as SiteFrame, t as PageIntro } from "./shell-zwIOBxAs.mjs";
-// node_modules/.nitro/vite/services/ssr/assets/certificate._id-Ct1lyQbB.js
+import { l as getCertificate, n as Route } from "./router-rWamx3MD.mjs";
+import { n as SiteFrame, t as PageIntro } from "./shell-BSbbXYAf.mjs";
+// node_modules/.nitro/vite/services/ssr/assets/certificate._id-DiDib4d9.js
 var import_jsx_runtime = require_jsx_runtime();
 function CertificatePage() {
 	const found = Route.useLoaderData() ?? getCertificate(Route.useParams().id);
