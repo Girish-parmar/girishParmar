@@ -167,8 +167,8 @@ export default defineConfig(({ command, isPreview }) => ({
     grokPwaPlugin(),
     tailwindcss(),
     tanstackStart({
-      spa: {
-        enabled: true,
+      prerender: {
+        enabled: false,
       },
     }),
     ...(command === "build" || isPreview
