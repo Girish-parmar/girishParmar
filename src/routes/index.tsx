@@ -72,27 +72,23 @@ function Home() {
         <p className="mx-auto max-w-3xl text-center text-lg leading-relaxed text-ink">{companyStory}</p>
       </Section>
 
-      <Section title="Achievements" lead="Two certificates, shown in full on their page.">
-        <div className="grid gap-4 md:grid-cols-2">
+      <Section title="Achievements">
+        <div className="grid gap-6 md:grid-cols-2">
           {importantCertificates.map((item) => (
-            <Card key={item.name}>
-              <img
-                src={item.image}
-                alt={item.name}
-                className="mb-5 w-full rounded-lg border border-line"
-              />
-              <h3 className="font-display text-2xl">{item.name}</h3>
-              <p className="mt-3 text-muted">{item.detail}</p>
-            </Card>
+            <Link key={item.id} to="/certificate/$id" params={{ id: item.id }} className="block">
+              <figure>
+                <img
+                  src={item.href}
+                  alt={item.name}
+                  className="w-full rounded-xl border border-line"
+                />
+                <figcaption className="mt-4">
+                  <h3 className="font-display text-2xl">{item.name}</h3>
+                  <p className="mt-1 text-muted">{item.detail}</p>
+                </figcaption>
+              </figure>
+            </Link>
           ))}
-        </div>
-        <div className="mt-8 text-center">
-          <Link
-            to="/achievements"
-            className="inline-flex min-h-11 items-center justify-center rounded-lg border border-line px-5 text-sm font-semibold text-ink hover:border-saffron hover:text-saffron"
-          >
-            See achievements
-          </Link>
         </div>
       </Section>
 

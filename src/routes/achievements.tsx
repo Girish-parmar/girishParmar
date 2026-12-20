@@ -1,7 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { certificates, importantCertificates, site, whatsapp } from "@/data/content";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { certificates, epatCertificates, importantCertificates, site, whatsapp } from "@/data/content";
 import { PageIntro, SiteFrame } from "@/components/site/shell";
-import { Card, ExternalLink, Section } from "@/components/site/ui";
+import { ExternalLink, Section } from "@/components/site/ui";
 
 export const Route = createFileRoute("/achievements")({
   head: () => ({
@@ -22,33 +22,66 @@ function AchievementsPage() {
     <SiteFrame>
       <PageIntro
         kicker="Achievements"
-        title="Certificates that matter"
-        lead="Two market certificates, shown in full. Other study sits below."
+        title="Main certificates"
+        lead="Quantsapp Option Certification Level 2, and the EPAT Certificate of Excellence."
       />
       <Section>
         <div className="grid gap-8">
           {importantCertificates.map((item) => (
-            <Card key={item.name}>
-              <img
-                src={item.image}
-                alt={item.name}
-                className="w-full rounded-lg border border-line"
-              />
-              <h2 className="mt-5 font-display text-2xl">{item.name}</h2>
-              <p className="mt-2 text-muted">{item.detail}</p>
-            </Card>
+            <Link key={item.id} to="/certificate/$id" params={{ id: item.id }} className="block">
+              <figure>
+                <img
+                  src={item.href}
+                  alt={item.name}
+                  className="w-full rounded-xl border border-line"
+                />
+                <figcaption className="mt-4">
+                  <h2 className="font-display text-2xl">{item.name}</h2>
+                  <p className="mt-1 text-muted">{item.detail}</p>
+                  <p className="mt-2 text-sm font-semibold text-saffron">View</p>
+                </figcaption>
+              </figure>
+            </Link>
           ))}
         </div>
       </Section>
-      <Section title="Other certificates">
-        <div className="grid gap-3 md:grid-cols-2">
-          {certificates.map((item) => (
-            <Card key={item.name}>
-              <p className="font-semibold">{item.name}</p>
-              <p className="mt-1 text-sm text-muted">{item.detail}</p>
-            </Card>
+      <Section title="EPAT modules" lead="Links only. Open the certificate.">
+        <ul className="mx-auto max-w-3xl divide-y divide-line">
+          {epatCertificates.map((item) => (
+            <li key={item.id} className="flex flex-wrap items-baseline justify-between gap-3 py-4">
+              <div>
+                <p className="font-semibold">{item.name}</p>
+                <p className="text-sm text-muted">{item.detail}</p>
+              </div>
+              <Link
+                to="/certificate/$id"
+                params={{ id: item.id }}
+                className="text-sm font-semibold text-saffron hover:underline"
+              >
+                View
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
+      </Section>
+      <Section title="Other certificates">
+        <ul className="mx-auto max-w-3xl divide-y divide-line">
+          {certificates.map((item) => (
+            <li key={item.id} className="flex flex-wrap items-baseline justify-between gap-3 py-4">
+              <div>
+                <p className="font-semibold">{item.name}</p>
+                <p className="text-sm text-muted">{item.detail}</p>
+              </div>
+              <Link
+                to="/certificate/$id"
+                params={{ id: item.id }}
+                className="text-sm font-semibold text-saffron hover:underline"
+              >
+                View
+              </Link>
+            </li>
+          ))}
+        </ul>
         <div className="mt-10 text-center">
           <ExternalLink href={whatsapp.href}>{whatsapp.label}</ExternalLink>
         </div>

@@ -1,5 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { certificates, importantCertificates, practice, site, whatsapp } from "@/data/content";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { importantCertificates, practice, site, whatsapp } from "@/data/content";
 import { PageIntro, SiteFrame } from "@/components/site/shell";
 import { Card, ExternalLink, Section } from "@/components/site/ui";
 
@@ -35,28 +35,22 @@ function ExpertisePage() {
           ))}
         </div>
       </Section>
-      <Section title="Important certificates">
+      <Section title="Main certificates">
         <div className="grid gap-6 md:grid-cols-2">
           {importantCertificates.map((item) => (
-            <Card key={item.name}>
-              <img
-                src={item.image}
-                alt={item.name}
-                className="mb-5 w-full rounded-lg border border-line"
-              />
-              <p className="font-semibold">{item.name}</p>
-              <p className="mt-1 text-sm text-muted">{item.detail}</p>
-            </Card>
-          ))}
-        </div>
-      </Section>
-      <Section title="Other certificates">
-        <div className="grid gap-3 md:grid-cols-2">
-          {certificates.map((item) => (
-            <Card key={item.name}>
-              <p className="font-semibold">{item.name}</p>
-              <p className="mt-1 text-sm text-muted">{item.detail}</p>
-            </Card>
+            <Link key={item.id} to="/certificate/$id" params={{ id: item.id }} className="block">
+              <figure>
+                <img
+                  src={item.href}
+                  alt={item.name}
+                  className="w-full rounded-xl border border-line"
+                />
+                <figcaption className="mt-4">
+                  <p className="font-semibold">{item.name}</p>
+                  <p className="mt-1 text-sm text-muted">{item.detail}</p>
+                </figcaption>
+              </figure>
+            </Link>
           ))}
         </div>
         <div className="mt-10 text-center">

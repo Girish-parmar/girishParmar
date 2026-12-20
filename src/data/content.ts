@@ -36,27 +36,74 @@ export const education = [
   },
 ];
 
-export const importantCertificates = [
+export type Certificate = {
+  id: string;
+  name: string;
+  detail: string;
+  knowledge: string;
+  href?: string;
+  image?: boolean;
+};
+
+export const importantCertificates: Certificate[] = [
   {
+    id: "quantsapp",
     name: "Quantsapp Option Certification Level 2",
     detail: "Batch 6 · 24 October 2023 to 8 February 2024",
-    image: "/cert-quantsapp.jpg",
+    knowledge: "Options systems for different market conditions, live market practice, and how to read and trade options with a plan.",
+    href: "/cert-quantsapp.jpg",
+    image: true,
   },
   {
+    id: "epat-excellence",
     name: "EPAT Certificate of Excellence",
     detail: "Executive Programme in Algorithmic Trading · QuantInsti · Issued 11 December 2026",
-    image: "/cert-epat.png",
+    knowledge: "Algorithmic trading from idea to code: statistics, market microstructure, options, portfolio risk, machine learning, and a proctored final exam.",
+    href: "/cert-epat.png",
+    image: true,
   },
 ];
 
-export const certificates = [
-  { name: "NCC B Certificate", detail: "B Grade · 2003" },
-  { name: "Microsoft Office", detail: "2006" },
-  { name: "Algorithmic Trading", detail: "Future University · Aseem Singhal" },
-  { name: "Market certificates", detail: "StockEdge and QuantInsti" },
-  { name: "B10x", detail: "Artificial intelligence" },
-  { name: "IRA Skill", detail: "Silver Club · Quantum Club" },
+export const epatCertificates: Certificate[] = [
+  { id: "primer-macro", name: "Primer 1: Macroeconomics", detail: "29 April 2025", knowledge: "How the economy moves prices: rates, growth, inflation, and the link to markets.", href: "/certs/primer-macro.pdf" },
+  { id: "primer-markets", name: "Primer 2: Stock Market Basics", detail: "4 May 2025", knowledge: "How markets are organised, how an order works, and the basics of stocks and derivatives.", href: "/certs/primer-markets.pdf" },
+  { id: "primer-excel", name: "Primer 3: Excel", detail: "4 May 2025", knowledge: "Excel for market work: clean data, formulas, and a first check of a number before code.", href: "/certs/primer-excel.pdf" },
+  { id: "epat-start", name: "Getting Started with EPAT", detail: "27 May 2025", knowledge: "How the EPAT programme is built, and the path from lecture to exam.", href: "/certs/epat-start.pdf" },
+  { id: "primer-stats", name: "Primer 4: Statistics", detail: "13 July 2025", knowledge: "Statistics used before a strategy: mean, spread, and what a number does and does not prove.", href: "/certs/primer-stats.pdf" },
+  { id: "tbp", name: "Trading and Back-testing Platforms", detail: "13 September 2025", knowledge: "How to test a strategy on past data, and what a back-test can hide.", href: "/certs/tbp.pdf" },
+  { id: "mmt", name: "Market Microstructure for Trading", detail: "24 September 2025", knowledge: "How orders meet, how spreads form, and why the book matters to a trade.", href: "/certs/mmt.pdf" },
+  { id: "asq", name: "Advanced Statistics for Quant Strategies", detail: "5 January 2026", knowledge: "Statistics used to build and test a quantitative strategy.", href: "/certs/asq.pdf" },
+  { id: "sfm", name: "Statistics for Financial Markets", detail: "26 April 2026", knowledge: "Market data, returns, and the statistics used to read them.", href: "/certs/sfm.pdf" },
+  { id: "ots", name: "Options Trading and Strategies", detail: "19 August 2026", knowledge: "Options pricing, Greeks, and strategies that can be coded.", href: "/certs/ots.pdf" },
+  { id: "mlt", name: "Machine Learning for Trading", detail: "19 August 2026", knowledge: "Where machine learning helps a trading idea, and where it fails.", href: "/certs/mlt.pdf" },
+  { id: "prm", name: "Portfolio Optimization and Risk Management", detail: "19 August 2026", knowledge: "How to size a book, measure risk, and keep one loss from ending the system.", href: "/certs/prm.pdf" },
+  { id: "tio", name: "Trading Tech, Infra and Operations", detail: "19 August 2026", knowledge: "The systems behind a live trade: data, execution, and the operations that keep it running.", href: "/certs/tio.pdf" },
 ];
+
+export const certificates: Certificate[] = [
+  { id: "ncc", name: "NCC B Certificate", detail: "B Grade · 2003", knowledge: "Discipline, field training, and working as part of a unit." },
+  { id: "microsoft-office", name: "Microsoft Office", detail: "2006", knowledge: "Word, Excel, and PowerPoint for daily office work." },
+  { id: "future-university", name: "Algorithmic Trading", detail: "Future University · Aseem Singhal", knowledge: "How to turn a trading idea into a rule that can be tested." },
+  { id: "stockedge", name: "Market certificates", detail: "StockEdge and QuantInsti", knowledge: "Market reading, screeners, and short courses in quantitative trading." },
+  { id: "b10x", name: "B10x", detail: "Artificial intelligence", knowledge: "Using AI tools to get a useful result from a clear request." },
+  { id: "ira", name: "IRA Skill", detail: "Silver Club · Quantum Club", knowledge: "Language, habits, and how a message lands with another person." },
+];
+
+export const allCertificates: Certificate[] = [
+  ...importantCertificates,
+  ...epatCertificates,
+  ...certificates,
+];
+
+export function getCertificate(id: string) {
+  const index = allCertificates.findIndex((item) => item.id === id);
+  if (index < 0) return null;
+  return {
+    current: allCertificates[index],
+    previous: index > 0 ? allCertificates[index - 1] : null,
+    next: index < allCertificates.length - 1 ? allCertificates[index + 1] : null,
+  };
+}
 
 export const companyPath = [
   { role: "Junior Assistant", detail: "Joined May 2008" },
