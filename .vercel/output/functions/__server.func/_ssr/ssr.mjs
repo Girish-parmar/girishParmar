@@ -1,6 +1,6 @@
 import "../_runtime.mjs";
 import { a as mergeHeaders, c as makeSerovalPlugin, i as defaultSerovalDeserializerPlugins, l as toCrossJSONAsync, m as createSerializationAdapter, n as getNormalizedURL, o as parseSetCookie, r as createRawStreamRPCPlugin, s as splitSetCookieString, t as attachRouterServerSsrUtils, u as toCrossJSONStream } from "../_libs/@tanstack/router-core+[...].mjs";
-import { Ft as waitForReason, Gt as isNotFound, Ht as isPromise, It as _getRenderedMatches, Kt as require_react, Mt as getStylesheetHref, Nt as resolveManifestAssetLink, Pt as resolveManifestCssLink, Ut as rootRouteId, Vt as isDangerousProtocol, Wt as isRedirect, a as isSsrResponse, i as disposeSsrResponse, jt as getScriptPreloadAttrs, n as bindSsrResponseToRequest, o as normalizeSsrResponse, p as RouterProvider, r as defineHandlerCallback, s as stripSsrResponseBody, t as renderRouterToStream, x as require_jsx_runtime, zt as invariant } from "../_libs/@tanstack/react-router+[...].mjs";
+import { Ft as waitForReason, Gt as isNotFound, Ht as isPromise, It as _getRenderedMatches, Mt as getStylesheetHref, Nt as resolveManifestAssetLink, Pt as resolveManifestCssLink, Ut as rootRouteId, Vt as isDangerousProtocol, Wt as isRedirect, a as isSsrResponse, i as disposeSsrResponse, jt as getScriptPreloadAttrs, n as bindSsrResponseToRequest, o as normalizeSsrResponse, p as RouterProvider, qt as require_react, r as defineHandlerCallback, s as stripSsrResponseBody, t as renderRouterToStream, x as require_jsx_runtime, zt as invariant } from "../_libs/@tanstack/react-router+[...].mjs";
 import { AsyncLocalStorage } from "node:async_hooks";
 import { t as fromJSON } from "../_libs/seroval.mjs";
 import { n as createServerHistory } from "../_libs/tanstack__history.mjs";
@@ -483,7 +483,7 @@ function getSerializedResponseState() {
 * the dev styles URL for route-scoped CSS collection.
 */
 async function getStartManifest(matchedRoutes) {
-	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-DQlgWFYn.mjs");
+	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-n5FDmYav.mjs");
 	const startManifest = tsrStartManifest();
 	let routes = startManifest.routes;
 	routes[rootRouteId];
@@ -1809,7 +1809,7 @@ var getBaseManifest = getProdBaseManifest;
 var createEarlyHintsForRequest = createEarlyHintsCollector;
 async function loadEntries() {
 	const [routerEntry, startEntry, pluginAdapters] = await Promise.all([
-		import("./router-CAkcbqsI.mjs").then((n) => n.t),
+		import("./router-B9_cz6wp.mjs").then((n) => n.t),
 		import("./start-COmmreO7.mjs"),
 		import("./empty-plugin-adapters-CeyhLWeJ.mjs")
 	]);

@@ -1,7 +1,8 @@
-import { a as experience, f as site, i as education, o as highlights, p as whatsapp, s as philosophy } from "./router-CAkcbqsI.mjs";
-import { a as SiteFrame, i as Section, n as ExternalLink, t as Card } from "./ui-ClMQfa_t.mjs";
-import { x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-// node_modules/.nitro/vite/services/ssr/assets/routes-CnhpJkgv.js
+import { x as require_jsx_runtime, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
+import { _ as whatsapp, a as companyStory, c as experience, d as importantCertificates, f as philosophy, g as site, o as education, u as highlights } from "./router-B9_cz6wp.mjs";
+import { n as SiteFrame } from "./shell-zwIOBxAs.mjs";
+import { n as ExternalLink, r as Section, t as Card } from "./ui-BNq44OHh.mjs";
+// node_modules/.nitro/vite/services/ssr/assets/routes-LvOcLlvg.js
 var import_jsx_runtime = require_jsx_runtime();
 function Home() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SiteFrame, { children: [
@@ -71,7 +72,39 @@ function Home() {
 			})
 		}),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Section, {
-			title: "The path so far",
+			title: "In my company",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mx-auto max-w-3xl text-center text-lg leading-relaxed text-ink",
+				children: companyStory
+			})
+		}),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Section, {
+			title: "Achievements",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "grid gap-6 md:grid-cols-2",
+				children: importantCertificates.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
+					to: "/certificate/$id",
+					params: { id: item.id },
+					className: "block",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("figure", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+						src: item.href,
+						alt: item.name,
+						className: "w-full rounded-xl border border-line"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("figcaption", {
+						className: "mt-4",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
+							className: "font-display text-2xl",
+							children: item.name
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mt-1 text-muted",
+							children: item.detail
+						})]
+					})] })
+				}, item.id))
+			})
+		}),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Section, {
+			title: "Earlier work",
 			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "grid gap-4 md:grid-cols-2",
 				children: experience.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {

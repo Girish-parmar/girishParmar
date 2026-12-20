@@ -1,8 +1,8 @@
 import { r as __toESM } from "../_runtime.mjs";
-import { Kt as require_react, _ as createFileRoute, b as useRouter, d as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, u as Scripts, v as createRootRoute, x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
+import { Kt as notFound, _ as createFileRoute, b as useRouter, d as HeadContent, g as lazyRouteComponent, h as Outlet, m as createRouter, qt as require_react, u as Scripts, v as createRootRoute, x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { n as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-// node_modules/.nitro/vite/services/ssr/assets/router-CAkcbqsI.js
+// node_modules/.nitro/vite/services/ssr/assets/router-B9_cz6wp.js
 var import_jsx_runtime = require_jsx_runtime();
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var __defProp = Object.defineProperty;
@@ -363,13 +363,6 @@ var whatsapp = {
 	sticky: "WhatsApp",
 	note: "Business WhatsApp only. Tell me the skill you want to improve, or the income goal."
 };
-var phones = [{
-	label: "Office",
-	number: "9601289915"
-}, {
-	label: "Secondary",
-	number: "9106779339"
-}];
 var education = [
 	{
 		degree: "Bachelor of Science (Mathematics)",
@@ -381,65 +374,177 @@ var education = [
 	},
 	{
 		degree: "Bachelor of Education",
-		detail: "Saurashtra University, Rajkot · 2007"
+		detail: "Saurashtra University, Rajkot · First Class · 2007"
+	}
+];
+var importantCertificates = [{
+	id: "quantsapp",
+	name: "Quantsapp Option Certification Level 2",
+	detail: "Batch 6 · 24 October 2023 to 8 February 2024",
+	knowledge: "Options systems for different market conditions, live market practice, and how to read and trade options with a plan.",
+	href: "/cert-quantsapp.jpg",
+	image: true
+}, {
+	id: "epat-excellence",
+	name: "EPAT Certificate of Excellence",
+	detail: "Executive Programme in Algorithmic Trading · QuantInsti · Issued 11 December 2026",
+	knowledge: "Algorithmic trading from idea to code: statistics, market microstructure, options, portfolio risk, machine learning, and a proctored final exam.",
+	href: "/cert-epat.png",
+	image: true
+}];
+var epatCertificates = [
+	{
+		id: "primer-macro",
+		name: "Primer 1: Macroeconomics",
+		detail: "29 April 2025",
+		knowledge: "How the economy moves prices: rates, growth, inflation, and the link to markets.",
+		href: "/certs/primer-macro.pdf"
+	},
+	{
+		id: "primer-markets",
+		name: "Primer 2: Stock Market Basics",
+		detail: "4 May 2025",
+		knowledge: "How markets are organised, how an order works, and the basics of stocks and derivatives.",
+		href: "/certs/primer-markets.pdf"
+	},
+	{
+		id: "primer-excel",
+		name: "Primer 3: Excel",
+		detail: "4 May 2025",
+		knowledge: "Excel for market work: clean data, formulas, and a first check of a number before code.",
+		href: "/certs/primer-excel.pdf"
+	},
+	{
+		id: "epat-start",
+		name: "Getting Started with EPAT",
+		detail: "27 May 2025",
+		knowledge: "How the EPAT programme is built, and the path from lecture to exam.",
+		href: "/certs/epat-start.pdf"
+	},
+	{
+		id: "primer-stats",
+		name: "Primer 4: Statistics",
+		detail: "13 July 2025",
+		knowledge: "Statistics used before a strategy: mean, spread, and what a number does and does not prove.",
+		href: "/certs/primer-stats.pdf"
+	},
+	{
+		id: "tbp",
+		name: "Trading and Back-testing Platforms",
+		detail: "13 September 2025",
+		knowledge: "How to test a strategy on past data, and what a back-test can hide.",
+		href: "/certs/tbp.pdf"
+	},
+	{
+		id: "mmt",
+		name: "Market Microstructure for Trading",
+		detail: "24 September 2025",
+		knowledge: "How orders meet, how spreads form, and why the book matters to a trade.",
+		href: "/certs/mmt.pdf"
+	},
+	{
+		id: "asq",
+		name: "Advanced Statistics for Quant Strategies",
+		detail: "5 January 2026",
+		knowledge: "Statistics used to build and test a quantitative strategy.",
+		href: "/certs/asq.pdf"
+	},
+	{
+		id: "sfm",
+		name: "Statistics for Financial Markets",
+		detail: "26 April 2026",
+		knowledge: "Market data, returns, and the statistics used to read them.",
+		href: "/certs/sfm.pdf"
+	},
+	{
+		id: "ots",
+		name: "Options Trading and Strategies",
+		detail: "19 August 2026",
+		knowledge: "Options pricing, Greeks, and strategies that can be coded.",
+		href: "/certs/ots.pdf"
+	},
+	{
+		id: "mlt",
+		name: "Machine Learning for Trading",
+		detail: "19 August 2026",
+		knowledge: "Where machine learning helps a trading idea, and where it fails.",
+		href: "/certs/mlt.pdf"
+	},
+	{
+		id: "prm",
+		name: "Portfolio Optimization and Risk Management",
+		detail: "19 August 2026",
+		knowledge: "How to size a book, measure risk, and keep one loss from ending the system.",
+		href: "/certs/prm.pdf"
+	},
+	{
+		id: "tio",
+		name: "Trading Tech, Infra and Operations",
+		detail: "19 August 2026",
+		knowledge: "The systems behind a live trade: data, execution, and the operations that keep it running.",
+		href: "/certs/tio.pdf"
 	}
 ];
 var certificates = [
 	{
+		id: "ncc",
 		name: "NCC B Certificate",
-		detail: "B Grade · 2003"
+		detail: "B Grade · 2003",
+		knowledge: "Discipline, field training, and working as part of a unit."
 	},
 	{
+		id: "microsoft-office",
 		name: "Microsoft Office",
-		detail: "2006"
+		detail: "2006",
+		knowledge: "Word, Excel, and PowerPoint for daily office work."
 	},
 	{
-		name: "Option Certificate 2.0",
-		detail: "Quantsapp · 2023"
-	},
-	{
-		name: "Executive Program in Algorithmic Trading",
-		detail: "QuantInsti"
-	},
-	{
+		id: "future-university",
 		name: "Algorithmic Trading",
-		detail: "Future University · Aseem Singhal"
+		detail: "Future University · Aseem Singhal",
+		knowledge: "How to turn a trading idea into a rule that can be tested."
 	},
 	{
+		id: "stockedge",
 		name: "Market certificates",
-		detail: "StockEdge and QuantInsti"
+		detail: "StockEdge and QuantInsti",
+		knowledge: "Market reading, screeners, and short courses in quantitative trading."
 	},
 	{
+		id: "b10x",
 		name: "B10x",
-		detail: "Artificial intelligence"
+		detail: "Artificial intelligence",
+		knowledge: "Using AI tools to get a useful result from a clear request."
 	},
 	{
-		name: "Microsoft Certified Aspire Coach",
-		detail: "Microsoft"
-	},
-	{
+		id: "ira",
 		name: "IRA Skill",
-		detail: "Silver Club · Quantum Club"
+		detail: "Silver Club · Quantum Club",
+		knowledge: "Language, habits, and how a message lands with another person."
 	}
 ];
-var experience = [
-	{
-		role: "Superintendent of Accounts",
-		detail: "Public sector company · 18 years"
-	},
-	{
-		role: "Trainer",
-		detail: "Helps colleagues get a useful result from AI"
-	},
-	{
-		role: "Computer teacher",
-		detail: "Secondary school, Mavdi Plot · part time · 2007–08"
-	},
-	{
-		role: "Computer class assistant",
-		detail: "MS Office, Rajkot · part time"
-	}
+var allCertificates = [
+	...importantCertificates,
+	...epatCertificates,
+	...certificates
 ];
+function getCertificate(id) {
+	const index = allCertificates.findIndex((item) => item.id === id);
+	if (index < 0) return null;
+	return {
+		current: allCertificates[index],
+		previous: index > 0 ? allCertificates[index - 1] : null,
+		next: index < allCertificates.length - 1 ? allCertificates[index + 1] : null
+	};
+}
+var companyStory = "I joined as a Junior Assistant in May 2008. I was promoted to Senior Assistant in December 2012, then to Deputy Superintendent of Accounts in December 2013, and to Superintendent of Accounts in December 2020. I currently work as Section Head in the Expenditure Section.";
+var experience = [{
+	role: "Computer class assistant",
+	detail: "MS Office, Rajkot · part time · 2006–07"
+}, {
+	role: "Computer teacher",
+	detail: "Secondary school, STD-10 · part time · 2007–08"
+}];
 var products = [
 	{
 		title: "Microsoft Excel with AI",
@@ -477,7 +582,7 @@ var practice = [
 	}
 ];
 var highlights = [
-	"Working as Superintendent of Accounts in a public sector company.",
+	"Superintendent of Accounts, Expenditure Section (Section Head). In the company since May 2008.",
 	"Bachelor in Mathematics, computer applications, and education from Saurashtra University, Rajkot.",
 	"Trains people to get a useful result from AI in my company.",
 	"Ongoing programs in Excel with AI, AI communication, and Power BI."
@@ -504,7 +609,7 @@ var promos = [
 		href: "https://olma.in"
 	}
 ];
-var styles_default = "/assets/styles-ChanrDOt.css";
+var styles_default = "/assets/styles-DReXu_ly.css";
 var personSchema = {
 	"@context": "https://schema.org",
 	"@graph": [{
@@ -534,7 +639,7 @@ var personSchema = {
 		]
 	}]
 };
-var Route$5 = createRootRoute({
+var Route$7 = createRootRoute({
 	head: () => ({
 		meta: [
 			{ charSet: "utf-8" },
@@ -586,74 +691,105 @@ var Route$5 = createRootRoute({
 		] })]
 	})
 });
-var $$splitComponentImporter$4 = () => import("./routes-CnhpJkgv.mjs");
-var Route$4 = createFileRoute("/")({
+var $$splitComponentImporter$6 = () => import("./routes-LvOcLlvg.mjs");
+var Route$6 = createFileRoute("/")({
 	head: () => ({ meta: [{ title: site.name }, {
 		name: "description",
-		content: "Girish Parmar. Teacher and trainer. Superintendent of Accounts in a public sector company, with 18 years of experience."
+		content: "Girish Parmar. Teacher and trainer. 18 years of experience in a public sector company."
+	}] }),
+	component: lazyRouteComponent($$splitComponentImporter$6, "component")
+});
+var $$splitComponentImporter$5 = () => import("./about-CqZtUYvY.mjs");
+var Route$5 = createFileRoute("/about")({
+	head: () => ({ meta: [{ title: `About | ${site.name}` }, {
+		name: "description",
+		content: "Girish Parmar. Teacher and trainer in Excel, AI, and Power BI."
+	}] }),
+	component: lazyRouteComponent($$splitComponentImporter$5, "component")
+});
+var $$splitComponentImporter$4 = () => import("./achievements-iV28_lOe.mjs");
+var Route$4 = createFileRoute("/achievements")({
+	head: () => ({ meta: [{ title: `Achievements | ${site.name}` }, {
+		name: "description",
+		content: "Quantsapp Option Certification Level 2 and EPAT Certificate of Excellence from QuantInsti."
 	}] }),
 	component: lazyRouteComponent($$splitComponentImporter$4, "component")
 });
-var $$splitComponentImporter$3 = () => import("./about-B_3HJnop.mjs");
-var Route$3 = createFileRoute("/about")({
-	head: () => ({ meta: [{ title: `About | ${site.name}` }, {
-		name: "description",
-		content: "Girish Parmar. Superintendent of Accounts in a public sector company. Teacher and trainer in Excel, AI, and Power BI."
-	}] }),
-	component: lazyRouteComponent($$splitComponentImporter$3, "component")
-});
-var $$splitComponentImporter$2 = () => import("./contact-C4Alxoov.mjs");
-var Route$2 = createFileRoute("/contact")({
+var $$splitComponentImporter$3 = () => import("./contact-B8GsDrLw.mjs");
+var Route$3 = createFileRoute("/contact")({
 	head: () => ({ meta: [{ title: `Contact | ${site.name}` }, {
 		name: "description",
 		content: `Business WhatsApp ${whatsapp.number}. ${site.email}.`
 	}] }),
-	component: lazyRouteComponent($$splitComponentImporter$2, "component")
+	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$1 = () => import("./courses-CPxSH2RV.mjs");
-var Route$1 = createFileRoute("/courses")({
+var $$splitComponentImporter$2 = () => import("./courses-zRxLPSeA.mjs");
+var Route$2 = createFileRoute("/courses")({
 	head: () => ({ meta: [{ title: `Programs | ${site.name}` }, {
 		name: "description",
 		content: site.description
 	}] }),
-	component: lazyRouteComponent($$splitComponentImporter$1, "component")
+	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter = () => import("./expertise-Bxmhz4iF.mjs");
-var Route = createFileRoute("/expertise")({
+var $$splitComponentImporter$1 = () => import("./expertise-DzgO-uzn.mjs");
+var Route$1 = createFileRoute("/expertise")({
 	head: () => ({ meta: [{ title: `Practice | ${site.name}` }, {
 		name: "description",
 		content: "Trading research, data, language, automation, and the certificates behind the coaching."
 	}] }),
+	component: lazyRouteComponent($$splitComponentImporter$1, "component")
+});
+var $$splitComponentImporter = () => import("./certificate._id-Ct1lyQbB.mjs");
+var Route = createFileRoute("/certificate/$id")({
+	head: ({ params }) => {
+		const found = getCertificate(params.id);
+		return { meta: [{ title: found ? `${found.current.name} | ${site.name}` : `Certificate | ${site.name}` }] };
+	},
+	loader: ({ params }) => {
+		const found = getCertificate(params.id);
+		if (!found) throw notFound();
+		return found;
+	},
 	component: lazyRouteComponent($$splitComponentImporter, "component")
 });
 var rootRouteChildren = {
-	IndexRoute: Route$4.update({
+	IndexRoute: Route$6.update({
 		id: "/",
 		path: "/",
-		getParentRoute: () => Route$5
+		getParentRoute: () => Route$7
 	}),
-	AboutRoute: Route$3.update({
+	AboutRoute: Route$5.update({
 		id: "/about",
 		path: "/about",
-		getParentRoute: () => Route$5
+		getParentRoute: () => Route$7
 	}),
-	ContactRoute: Route$2.update({
+	AchievementsRoute: Route$4.update({
+		id: "/achievements",
+		path: "/achievements",
+		getParentRoute: () => Route$7
+	}),
+	ContactRoute: Route$3.update({
 		id: "/contact",
 		path: "/contact",
-		getParentRoute: () => Route$5
+		getParentRoute: () => Route$7
 	}),
-	CoursesRoute: Route$1.update({
+	CoursesRoute: Route$2.update({
 		id: "/courses",
 		path: "/courses",
-		getParentRoute: () => Route$5
+		getParentRoute: () => Route$7
 	}),
-	ExpertiseRoute: Route.update({
+	ExpertiseRoute: Route$1.update({
 		id: "/expertise",
 		path: "/expertise",
-		getParentRoute: () => Route$5
+		getParentRoute: () => Route$7
+	}),
+	CertificateIdRoute: Route.update({
+		id: "/certificate/$id",
+		path: "/certificate/$id",
+		getParentRoute: () => Route$7
 	})
 };
-var routeTree = Route$5._addFileChildren(rootRouteChildren)._addFileTypes();
+var routeTree = Route$7._addFileChildren(rootRouteChildren)._addFileTypes();
 var router_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 function getRouter() {
 	return createRouter({
@@ -662,4 +798,4 @@ function getRouter() {
 		defaultErrorComponent: AppErrorComponent
 	});
 }
-export { experience as a, phones as c, promos as d, site as f, education as i, practice as l, certificates as n, highlights as o, whatsapp as p, comingNext as r, philosophy as s, router_exports as t, products as u };
+export { whatsapp as _, companyStory as a, experience as c, importantCertificates as d, philosophy as f, site as g, promos as h, comingNext as i, getCertificate as l, products as m, Route as n, education as o, practice as p, certificates as r, epatCertificates as s, router_exports as t, highlights as u };

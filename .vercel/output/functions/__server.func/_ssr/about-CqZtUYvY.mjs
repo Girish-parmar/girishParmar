@@ -1,14 +1,15 @@
-import { a as experience, i as education, o as highlights, p as whatsapp } from "./router-CAkcbqsI.mjs";
-import { a as SiteFrame, i as Section, n as ExternalLink, r as PageIntro, t as Card } from "./ui-ClMQfa_t.mjs";
+import { _ as whatsapp, a as companyStory, c as experience, o as education, u as highlights } from "./router-B9_cz6wp.mjs";
+import { n as SiteFrame, t as PageIntro } from "./shell-zwIOBxAs.mjs";
+import { n as ExternalLink, r as Section, t as Card } from "./ui-BNq44OHh.mjs";
 import { x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-// node_modules/.nitro/vite/services/ssr/assets/about-B_3HJnop.js
+// node_modules/.nitro/vite/services/ssr/assets/about-CqZtUYvY.js
 var import_jsx_runtime = require_jsx_runtime();
 function AboutPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SiteFrame, { children: [
 		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(PageIntro, {
 			kicker: "About",
 			title: "Girish Parmar",
-			lead: "A teacher and trainer. Superintendent of Accounts in a public sector company, with 18 years of experience."
+			lead: "A teacher and trainer. I help people who are stuck by turning a problem into one system they can use again."
 		}),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 			className: "mx-auto max-w-3xl space-y-4 px-5 pb-6 md:px-8",
@@ -38,7 +39,14 @@ function AboutPage() {
 				})] }),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 					className: "font-display text-2xl",
-					children: "Work"
+					children: "In my company"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "mt-4 leading-relaxed",
+					children: companyStory
+				})] }),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+					className: "font-display text-2xl",
+					children: "Earlier work"
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
 					className: "mt-4 space-y-4",
 					children: experience.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {

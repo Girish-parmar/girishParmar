@@ -1,7 +1,8 @@
-import { l as practice, n as certificates, p as whatsapp } from "./router-CAkcbqsI.mjs";
-import { a as SiteFrame, i as Section, n as ExternalLink, r as PageIntro, t as Card } from "./ui-ClMQfa_t.mjs";
-import { x as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-// node_modules/.nitro/vite/services/ssr/assets/expertise-Bxmhz4iF.js
+import { x as require_jsx_runtime, y as Link } from "../_libs/@tanstack/react-router+[...].mjs";
+import { _ as whatsapp, d as importantCertificates, p as practice } from "./router-B9_cz6wp.mjs";
+import { n as SiteFrame, t as PageIntro } from "./shell-zwIOBxAs.mjs";
+import { n as ExternalLink, r as Section, t as Card } from "./ui-BNq44OHh.mjs";
+// node_modules/.nitro/vite/services/ssr/assets/expertise-DzgO-uzn.js
 var import_jsx_runtime = require_jsx_runtime();
 function ExpertisePage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SiteFrame, { children: [
@@ -21,16 +22,28 @@ function ExpertisePage() {
 			})] }, item.title))
 		}) }),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Section, {
-			title: "Certificates",
+			title: "Main certificates",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "grid gap-3 md:grid-cols-2",
-				children: certificates.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-					className: "font-semibold",
-					children: item.name
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-					className: "mt-1 text-sm text-muted",
-					children: item.detail
-				})] }, item.name))
+				className: "grid gap-6 md:grid-cols-2",
+				children: importantCertificates.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
+					to: "/certificate/$id",
+					params: { id: item.id },
+					className: "block",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("figure", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+						src: item.href,
+						alt: item.name,
+						className: "w-full rounded-xl border border-line"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("figcaption", {
+						className: "mt-4",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "font-semibold",
+							children: item.name
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mt-1 text-sm text-muted",
+							children: item.detail
+						})]
+					})] })
+				}, item.id))
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "mt-10 text-center",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ExternalLink, {
