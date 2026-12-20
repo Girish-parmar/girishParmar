@@ -1,0 +1,163 @@
+{
+  "siteMeta": {
+    "title": "Girish Parmar | Excel, AI Productivity & Professional Communication",
+    "description": "Practical Excel and AI courses for working professionals. Join 1,000+ members getting daily tips, clear workflows, and real results — no coding required.",
+    "favicon": "/favicon.svg"
+  },
+  "hero": {
+    "headline": "Work Smarter with Excel & AI",
+    "subheadline": "Practical courses, daily tips, and a focused community for professionals who want measurable results — without writing code.",
+    "proof": "Trusted by 1,000+ professionals · 14+ years teaching experience",
+    "primaryButtonText": "Get Daily Excel Tips",
+    "secondaryButtonText": "Explore Courses"
+  },
+  "about": {
+    "title": "About Girish Parmar",
+    "summary": "I help working professionals master modern Excel, AI productivity tools, and clear professional communication so they can finish work faster and with more confidence. With a background in mathematics and computer applications, plus over 14 years of teaching and coaching, I focus only on skills that create immediate, visible results at work.",
+    "story": "After years of seeing smart people struggle with messy spreadsheets and unclear communication, I started building simple, practical systems. Today those systems help professionals save hours every week and present their work with greater clarity.",
+    "highlights": [
+      "14+ years of teaching and coaching experience",
+      "Founder of Gridroom (Excel & Power BI coaching studio)",
+      "Building OLMA.in — a course marketplace for practical professional skills",
+      "Daily educator on LinkedIn covering AI, Office productivity, and communication"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Mathematics",
+      "institution": "University",
+      "year": ""
+    },
+    {
+      "degree": "Post Graduate Diploma in Computer Applications (PGDCA)",
+      "institution": "Computer Applications",
+      "year": ""
+    },
+    {
+      "degree": "Bachelor of Education (B.Ed)",
+      "institution": "Education",
+      "year": ""
+    }
+  ],
+  "expertise": [
+    "Modern Excel formulas and dynamic arrays (XLOOKUP, FILTER, SORT, UNIQUE)",
+    "AI-powered productivity with ChatGPT and Microsoft Copilot",
+    "Data cleaning, analysis, and reporting workflows",
+    "Power BI dashboards and data storytelling",
+    "Professional communication and language patterns",
+    "Building simple systems and automations for daily work"
+  ],
+  "courses": [
+    {
+      "title": "Excel Crash Course: Work 10x Faster with AI",
+      "description": "Learn modern Excel formulas, data cleaning techniques, and practical AI workflows using ChatGPT and Microsoft Copilot. Designed for professionals who want faster results without coding.",
+      "externalLink": "https://olma.in"
+    },
+    {
+      "title": "Power BI Coaching Studio",
+      "description": "Build professional dashboards and reports. Learn data modeling, DAX basics, and visual storytelling through focused coaching sessions.",
+      "externalLink": "https://gridroom.in"
+    },
+    {
+      "title": "Professional Communication Essentials",
+      "description": "Improve clarity in emails, presentations, and workplace conversations using practical language frameworks and NLP-based patterns.",
+      "externalLink": "https://chat.whatsapp.com/YOUR_GROUP_LINK"
+    }
+  ],
+  "philosophy": {
+    "title": "How I Teach",
+    "points": [
+      "Start with real problems people face at work",
+      "Teach the simplest method that actually works",
+      "Focus on application over theory",
+      "Build confidence through small, visible wins",
+      "Keep everything practical and immediately usable"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "I used to spend hours cleaning data. After applying the methods Girish shared, I now finish the same work in under 30 minutes.",
+      "name": "Working Professional",
+      "role": "Finance Team"
+    },
+    {
+      "quote": "The daily tips are short and immediately useful. I’ve started using FILTER and XLOOKUP every week.",
+      "name": "Community Member",
+      "role": "Operations"
+    },
+    {
+      "quote": "Clear explanations without unnecessary theory. Exactly what I needed to improve my reports.",
+      "name": "Analyst",
+      "role": "Reporting"
+    }
+  ],
+  "contact": {
+    "title": "Get in Touch",
+    "description": "The fastest ways to connect are through the WhatsApp community or a short inquiry form. I regularly share tips and answer questions there.",
+    "email": "hello@girishparmar.in",
+    "location": "Ahmedabad, India"
+  },
+  "promotionalLinks": [
+    {
+      "title": "OLMA.in",
+      "description": "Course marketplace for practical professional skills",
+      "url": "https://olma.in"
+    },
+    {
+      "title": "Gridroom",
+      "description": "Excel & Power BI coaching studio",
+      "url": "https://gridroom.in"
+    },
+    {
+      "title": "LinkedIn",
+      "description": "Daily posts on AI, Excel, and professional skills",
+      "url": "https://linkedin.com/in/girishparmar"
+    }
+  ],
+  "whatsapp": {
+    "link": "https://chat.whatsapp.com/YOUR_GROUP_LINK",
+    "buttonText": "Get Daily Excel Tips",
+    "stickyText": "Join Group"
+  },
+  "googleForms": [
+    {
+      "title": "Course Inquiry Form",
+      "description": "Tell me about your goals and current challenges",
+      "link": "https://forms.gle/YOUR_FORM_LINK"
+    },
+    {
+      "title": "Coaching Application",
+      "description": "Apply for 1:1 or small-group coaching",
+      "link": "https://forms.gle/YOUR_COACHING_FORM"
+    }
+  ],
+  "getStarted": {
+    "title": "Get Started",
+    "subtitle": "Choose the option that fits you best right now.",
+    "options": [
+      {
+        "id": "whatsapp",
+        "title": "Join WhatsApp Group",
+        "description": "Get daily tips, AI prompts, and community support.",
+        "buttonText": "Get Daily Tips",
+        "type": "whatsapp"
+      },
+      {
+        "id": "form",
+        "title": "Fill Inquiry Form",
+        "description": "Share your goals. I’ll recommend the right next step.",
+        "buttonText": "Open Form",
+        "type": "form",
+        "formIndex": 0
+      },
+      {
+        "id": "course",
+        "title": "Visit Course Website",
+        "description": "Explore practical Excel and AI courses on OLMA.in.",
+        "buttonText": "Browse Courses",
+        "type": "promo",
+        "promoIndex": 0
+      }
+    ]
+  }
+}

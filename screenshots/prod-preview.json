@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Girish Parmar",
+      "hasCanvas": false,
+      "bodyTextLen": 1691,
+      "bodyTextHash": "fa3388a9d77ab0b2081b3e92647d9bf58929093bad0c0999794ec5aa9c0f84a1",
+      "bodyTextPrefix": "Skip to content Girish Parmar Home About Practice Programs Conta",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Girish Parmar",
+      "hasCanvas": false,
+      "bodyTextLen": 1663,
+      "bodyTextHash": "b6f36d6ddb7b643787732db7e974e948a530a616ca9ec2e2d4435f395681c69f",
+      "bodyTextPrefix": "Skip to content Girish Parmar TEACHER AND TRAINER Girish Parmar ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/prod-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/prod-preview.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
