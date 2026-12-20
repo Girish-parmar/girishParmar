@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Girish Parmar">
+  <rect width="32" height="32" rx="7" fill="#1A1612"/>
+  <path fill="#9A3412" d="M22.6 13.2h-7.1v3.4h7.1v3.6c0 4.5-3.4 7.6-8.1 7.6S6.2 24.7 6.2 18.9 9.8 8.4 14.5 8.4c2.4 0 4.3.9 5.7 2.3l2.5-2.6C20.7 6.1 17.8 4.8 14.5 4.8 7.6 4.8 2.6 10.4 2.6 17.4S7.6 30 14.5 30c6 0 10.9-3.9 10.9-9.8V13.2z"/>
+  <rect x="23.2" y="3.2" width="5.6" height="5.6" rx="1.2" fill="#F6F1E7"/>
+</svg>
